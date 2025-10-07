@@ -1,0 +1,43 @@
+# Node modules
+node_modules/
+assets/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+android/
+# Expo
+.expo/
+.expo-shared/
+
+# React Native build folders
+android/app/build/
+ios/build/
+*.xcworkspace
+*.xcuserdatad
+*.xcodeproj/project.xcworkspace/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment files (API keys, secrets)
+.env
+.env.local
+.env.*.local
+
+# Metro bundler cache
+metro-cache/
+.expo-cache/
+
+# VSCode
+.vscode/
+
+# Misc
+.DS_Store
+.idea/
